@@ -2,7 +2,7 @@ import requests
 from bs4 import BeautifulSoup
 
 NTFY_TOPIC = "bom_temp_v"  # Match your ntfy app topic
-THRESHOLD_C = 37.5
+THRESHOLD_C = 17.5
 
 url = "https://www.bom.gov.au/wa/observations/perth.shtml"
 headers = {"User-Agent": "Mozilla/5.0"}
